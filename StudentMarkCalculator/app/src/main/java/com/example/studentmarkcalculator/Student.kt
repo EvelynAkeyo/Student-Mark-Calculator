@@ -19,7 +19,10 @@ class Student {
         test2 = t2
     }
 
+    fun calcFinalMark(): Int {
+        return (test1 + test2) / 2
 
+    }
     fun calcFinalMark(): Int {
         return (test1 + test2) / 2
 
